@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>COFFEE SHOP</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="img/mdb-favicon.ico" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+    />
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+      
+    </script>
+  </head>
+  <div>
+    <!-- MDB -->
+    <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+    <!-- Custom scripts -->
+    <script type="text/javascript"></script>
+    <!--start projet-->
+    <script>
+  var myCarousel = document.querySelector('#carouselExampleCrossfade');
+  var carousel = new bootstrap.Carousel(myCarousel, {
+    interval: 2000, // الصور هتتقلب كل 2 ثانية
+    ride: 'carousel' // يبتدي يتحرك لوحده
+  });
+</script>
+    <!--..............navbar...............-->
+<nav class="navbar navbar-expand-lg bg-warning-subtle ">
+  <div class="container-md ">
+    <a class="navbar-brand " href="#">
+       <img src="./img/log coffe.jpeg" alt="loading" width="35px">
+      COFEE
+    </a>
+  </div>
+</nav>
+<!--.............END NAV.................-->
+<!--.......section 1.......-->
+<header>
+ <nav class="navbar navbar-expand-lg bg-warning-subtle">
+  <!-- Container wrapper -->
+  <div class="container-fluid">
+    <!-- Toggle button -->
+    <button
+      data-mdb-collapse-init
+      class="navbar-toggler"
+      type="button"
+      data-mdb-target="#navbarCenteredExample"
+      aria-controls="navbarCenteredExample"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Collapsible wrapper -->
+    <div
+      class="collapse navbar-collapse justify-content-center"
+      id="navbarCenteredExample"
+    >
+      <!-- Left links -->
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Menu</a>
+        </li>
+        <!-- Navbar dropdown -->
+        <li class="nav-item dropdown">
+          <a
+            data-mdb-dropdown-init
+            class="nav-link dropdown-toggle"
+            href="#"
+            id="navbarDropdown"
+            role="button"
+            aria-expanded="false"
+          >
+           About Us
+          </a>
+          <!-- Dropdown menu -->
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li>
+              <a class="dropdown-item" href="#">Action</a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="#">Another action</a>
+            </li>
+            <li><hr class="dropdown-divider" /></li>
+            <li>
+              <a class="dropdown-item" href="#">Something else here</a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <!-- Left links -->
+    </div>
+    <!-- Collapsible wrapper -->
+  </div>
+  <!-- Container wrapper -->
+</nav>
+
+  <!-- Background image -->
+  <div
+    class="p-5 text-center bg-image"
+    style="
+      background-image: url(./img/section2.jpeg);
+      height: 400px;
+    "
+  >
+    <div class="mask" style="background-color: rgba(0, 0, 0, 0.6);">
+      <div class="d-flex justify-content-center align-items-center h-100">
+        <div class="text-white">
+          <h1 class="mb-3">TAKE A BREAK</h1>
+          <h4 class="mb-3">HAVE THE BEST COFFEE</h4>
+          <a data-mdb-ripple-init class="btn btn-outline-light btn-lg" href="#!" role="button"
+          >order now</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Background image -->
+</header>
+<!--.................end section 1................-->
+
+
+<!--..............start section 2 siled.....................-->
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./img/hh1.jpeg" class="d-block" alt="Slide 1">
+    </div>
+    <div class="carousel-item">
+      <img src="./img/hh2.jpeg" class="d-block" alt="Slide 2">
+    </div>
+    <div class="carousel-item">
+      <img src="./img/hh3.jpeg" class="d-block" alt="Slide 3">
+    </div>
+    <div class="carousel-item">
+      <img src="./img/pexels-cottonbro-4547561 - Copy.jpg" class="d-block" alt="Slide 4">
+    </div>
+    <div class="carousel-item">
+      <img src="./img/section1.jpeg" class="d-block" alt="Slide 5">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- CSS لتصغير الصور ومسافات صغيرة -->
+<style>
+.carousel-inner img {
+  width: 80%;  /* حجم الصورة */
+  max-width: 600px;
+ max-height:550px;
+  margin: 0 auto; /* المسافة بين الصور */
+  display: block;
+}
+
+.carousel-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel {
+  padding: 20px 0; /* مسافة فوق وتحت */
+}
+</style>
+
+<!-- ملف JS لتشغيل السلايدر -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!--..............end section 2-->
+<!--.........start section 3.......................-->
+<div class="conten ">
+  <div class="text-center m-5">
+    <h3>MENU</h3>
+  </div>
+<div class="row ">
+  <div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/4PP.jpeg"  width="200px" height="40px"class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Arabian Coffee</h5>
+    <p class="card-text"></p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NAW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/2PP.jpeg" width="200px" height="40px" class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Matcha Latte</h5>
+    <p class="card-text"></p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NEW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/7HP.jpeg"  width="200px" height="40px"class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Iced Latte</h5>
+    <p class="card-text"></p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NEW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/po.jpeg" width="200px" height="40px" class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Turkish Coffee</h5>
+    <p class="card-text"></p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NEW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/12HR.jpeg" width="200px" height="40px" class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Hot Milk Coffee</h5>
+    <p class="card-text">.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NEW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/1 PP.jpeg"  width="200px" height="40px"class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Cappuccino</h5>
+    <p class="card-text">.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NEW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/3PP.jpeg"  width="200px" height="40px"  class="img-fluid"/>
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Hot Milk Coffee</h5>
+    <p class="card-text"></p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NAW</a>
+  </div>
+</div>
+<div class="card w-25">
+  <div class="bg-image hover-overlay" data-mdb-ripple-init data-mdb-ripple-color="light">
+    <img src="./img/MM1 - Copy.jpeg" class="img-fluid" width="200px" height="40px" />
+    <a href="#!">
+      <div class="mask" style="background-color: rgba(251, 251, 251, 0.15);"></div>
+    </a>
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Iced Sweetened Condensed Milk Coffee</h5>
+    <p class="card-text">Perfect for a cool treat.</p>
+    <a href="#!" class="btn btn-primary" data-mdb-ripple-init>ORDER NAW</a>
+  </div>
+</div>
+</div>
+</div>
+   
+    
+   
+
+
+  
+    
+  
+
+<!--..............end section 3..............-->
+<!--.................................from....................................................-->
+<div class="conrer ">
+<div class="CONTSD w-100%">
+ <div class="text-center m-5">
+    <h3> order new</h3>
+  </div>
+<form style="width: 26rem;" class="bg-warning-subtle w-100%">
+  <!-- Name input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="text" id="form4Example1" class="form-control" />
+    <label class="form-label" for="form4Example1">Name</label>
+  </div>
+
+  <!-- Email input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="email" id="form4Example2" class="form-control" />
+    <label class="form-label" for="form4Example2">Email address</label>
+  </div>
+
+  <!-- Message input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <textarea class="form-control" id="form4Example3" rows="4"></textarea>
+    <label class="form-label" for="form4Example3">ORDER NAW</label>
+  </div>
+
+  <!-- Checkbox -->
+  <div class="form-check d-flex justify-content-center mb-4">
+    <input
+      class="form-check-input me-2"
+      type="checkbox"
+      value=""
+      id="form4Example4"
+      checked
+    />
+    <label class="form-check-label" for="form4Example4">
+      Send me a copy of this message
+    </label>
+  </div>
+
+  <!-- Submit button -->
+  <button data-mdb-ripple-init type="button" class="btn btn-primary btn-block mb-4">Send</button>
+</form>
+<!--..................footer............................-->
+<footer class="text-center bg-warning-subtle">
+  <!-- Grid container -->
+  <div class="container pt-4">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-linkedin"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn btn-link btn-floating btn-lg text-body m-1"
+        href="#!"
+        role="button"
+        data-mdb-ripple-color="dark"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-body" href="">COFFEE SHOP.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+</div>
+
+</div>
+
+<!--...........END FOOTER............-->
+     <!-------...END SHOP......-->     
+         
+  <script>
+  var myCarousel = document.querySelector('#myCarousel');
+  var carousel = new bootstrap.Carousel(myCarousel, {
+    interval: 2000,  // كل 2 ثانية الصورة تتغير
+    ride: 'carousel'  // يبدأ الحركة لوحده
+  });
+</script>
+    
+ </body>
+</html>
